@@ -1,0 +1,11 @@
+{
+  "name": "Trellis CRM",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [5173, 4321],
+  "portsAttributes": {
+    "5173": { "label": "CRM app", "onAutoForward": "openBrowser" },
+    "4321": { "label": "API server", "onAutoForward": "silent" }
+  },
+  "postCreateCommand": "cd server && npm install && node src/seed.js && cd ../client && npm install",
+  "postStartCommand": "cd server && nohup node src/index.js > /tmp/api.log 2>&1 & cd ../client && nohup npm run dev -- --host > /tmp/web.log 2>&1 & sleep 2"
+}

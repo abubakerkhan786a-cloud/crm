@@ -6,6 +6,14 @@ Full-stack CRM built from the provided PDF dashboard designs. React + Vite front
 
 Dashboard, Contacts (+detail), Companies (+detail), Deals (+detail), Sales pipeline (kanban with drag & drop), Leads (+detail with AI scoring), Tasks, Calendar, Documents, Databases (renewals views), Reports, Automations (+detail), Team members, Settings, Inbox, Projects (+detail board), plus command palette (⌘K), shortcuts (?), and all modals/menus/popovers.
 
+## Preview in your browser (no install)
+
+1. Open the repo and click **Code → Codespaces → Create codespace**, or go directly to <https://codespaces.new/abubakerkhan786a-cloud/crm>
+2. Wait ~1 minute — dependencies install, the database seeds, and both servers start automatically
+3. A browser tab opens with the app (port 5173)
+
+**Login:** `ada@northwind.studio` / `northwind`
+
 ## Run it
 
 **1. Start the API server** (port 4321):
