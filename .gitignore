@@ -1,0 +1,7 @@
+node_modules/
+dist/
+crm.db
+crm.db-wal
+crm.db-shm
+.env
+*.log
